@@ -1,7 +1,9 @@
 # Hi, I'm **Gaby Carbone** 👋
 
 🎓 MS Student in **Microbiology** @ University of South Florida
+
 🔬 Researching **antibiotic-resistant bacteria** in the **Shaw Lab**
+
 💻 Using **Python** + **Jupyter Notebook** to analyze lab data and visualize results
 
 ---
